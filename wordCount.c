@@ -5,7 +5,7 @@
 #include "uthash.h" /* 같은 디렉터리에 uthash.h 포함 */
 
 #define WORD_COUNT 10
-#define FILE_PATH  "../words/tom-word-list.txt"
+#define FILE_PATH  "words/tom-word-list.txt"
 
 typedef struct {
     char *word; /* 키: 단어 */

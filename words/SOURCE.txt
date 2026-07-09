@@ -1,0 +1,19 @@
+tom-word-list.txt 출처 및 라이선스
+====================================
+
+원문
+  제목 : The Adventures of Tom Sawyer
+  저자 : Mark Twain (Samuel Langhorne Clemens, 1835–1910)
+  출처 : Project Gutenberg eBook #74
+         https://www.gutenberg.org/ebooks/74
+
+라이선스
+  퍼블릭 도메인 (Public Domain).
+  저작권 보호 기간이 만료된 저작물로, 미국 및 대부분의 국가에서
+  자유롭게 복사·배포·재사용할 수 있다.
+
+가공
+  Project Gutenberg 원문에서 헤더/푸터를 제거하고, 구두점을 정리한 뒤
+  공백 기준으로 토큰화하여 한 줄에 한 단어씩 저장한 파생 데이터이다.
+  "Project Gutenberg" 상표(trademark)를 포함하지 않으므로, 순수한
+  퍼블릭 도메인 텍스트로 취급한다.
